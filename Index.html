@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DavanteDent</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+            <a href="index.html">
+                <img src="/images/diente.jfif" alt="logo DavanteDent">
+            </a>
+            <h1 class="titulo">DAVANTEDENT S.A.</h1>
+    </header>
+    <main>
+        <form id="formCita">
+            <h2>Formulario para cita en DavanteDent</h2>
+            
+            <div>
+                <label for="fecha">Fecha de la cita: </label>
+                <input type="datetime-local" id="fecha" name="fecha" required> 
+            </div>
+
+            <div><h3>Información de paciente</h3></div>
+
+            <div>
+                <label for="nombre">Nombre: </label>
+                <input type="text" id="nombre" name="nombre" minlength="2" pattern=[A-Za-zÁ-ú\s]+ required>
+            </div>
+            <div>
+                <label for="apellidos">Apellidos: </label>
+                <input type="text" id="apellidos" name="apellidos" minlength="2" pattern=[A-Za-zÁ-ú\s]+ required>
+            </div>
+            <div>
+                <label for="dni">DNI: </label>
+                <input type="text" id="dni" name="dni" pattern="[0-9]{8}[A-Z]" title="8 números y letra mayúscula" required>
+            </div>
+            <div>
+                <label for="telefono">Teléfono: </label>
+                <input type="tel" id="telefono" name="telefono" pattern="[0-9]{9}" title="9 dígitos numéricos" required>
+            </div>
+            <div>
+                <label for="nacimiento">Fecha de nacimiento: </label>
+                <input type="date" id="nacimiento" name="nacimiento" required>
+            </div>
+            <div>
+                <label for="observaciones">Observaciones: </label>
+                <textarea id="observaciones" name="observaciones" placeholder="Información adicional..."></textarea>
+            </div>
+            <button type="submit">Solicitar Cita</button>
+        </form>
+
+        <div id="listaCitasContenedor"></div>
+        </main>
+    <footer>
+        <p>Puedes contactar con nosotros a través de los siguientes métodos:</p>
+        <ul>
+            <li>Email: <a href="mailto:davantedent@correofalso.com">davantedent@correofalso.com</a></li>
+            <li>Teléfono: <a href="tel:666666666">666 666 666</a></li>
+            <li>Dirección física: C/ Inexistente Nº4, Villanueva (Sevilla) CP: 11111</li>
+        </ul>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
